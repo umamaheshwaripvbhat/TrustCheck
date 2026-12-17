@@ -1,0 +1,95 @@
+
+> client@0.1.0 lint
+> eslint --format stylish
+
+
+/Users/umamaheshwari/Downloads/GUI_Programs 2/TrustCheck/client/src/app/about/page.tsx
+   4:10   warning  'Shield' is defined but never used                               @typescript-eslint/no-unused-vars
+  68:29   error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  68:175  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+/Users/umamaheshwari/Downloads/GUI_Programs 2/TrustCheck/client/src/app/auth/page.tsx
+   5:22  warning  'Sparkles' is defined but never used      @typescript-eslint/no-unused-vars
+  30:23  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/umamaheshwari/Downloads/GUI_Programs 2/TrustCheck/client/src/app/dashboard/page.tsx
+    5:5   warning  'LayoutDashboard' is defined but never used                                                                          @typescript-eslint/no-unused-vars
+   15:32  warning  'YAxis' is defined but never used                                                                                    @typescript-eslint/no-unused-vars
+   22:1   error    Use "@ts-expect-error" instead of "@ts-ignore", as "@ts-ignore" will do nothing if the following line is error-free  @typescript-eslint/ban-ts-comment
+   24:1   error    Use "@ts-expect-error" instead of "@ts-ignore", as "@ts-ignore" will do nothing if the following line is error-free  @typescript-eslint/ban-ts-comment
+   28:48  error    Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+   45:25  error    Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+  100:34  error    Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+  102:52  error    Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+  123:23  warning  'pageCount' is assigned a value but never used                                                                       @typescript-eslint/no-unused-vars
+  256:52  error    Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+  328:91  error    Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+  341:88  error    Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+  361:23  error    Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+
+/Users/umamaheshwari/Downloads/GUI_Programs 2/TrustCheck/client/src/app/email-check/page.tsx
+   9:5   warning  'ShieldCheck' is defined but never used   @typescript-eslint/no-unused-vars
+  10:5   warning  'ShieldAlert' is defined but never used   @typescript-eslint/no-unused-vars
+  13:5   warning  'CheckCircle2' is defined but never used  @typescript-eslint/no-unused-vars
+  14:5   warning  'XCircle' is defined but never used       @typescript-eslint/no-unused-vars
+  15:5   warning  'Info' is defined but never used          @typescript-eslint/no-unused-vars
+  16:5   warning  'ArrowRight' is defined but never used    @typescript-eslint/no-unused-vars
+  24:42  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  32:18  warning  'error' is defined but never used         @typescript-eslint/no-unused-vars
+
+/Users/umamaheshwari/Downloads/GUI_Programs 2/TrustCheck/client/src/app/learn/page.tsx
+  117:33  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+/Users/umamaheshwari/Downloads/GUI_Programs 2/TrustCheck/client/src/app/page.tsx
+  5:10  warning  'Zap' is defined but never used  @typescript-eslint/no-unused-vars
+
+/Users/umamaheshwari/Downloads/GUI_Programs 2/TrustCheck/client/src/app/result/page.tsx
+    8:5    warning  'ShieldAlert' is defined but never used                          @typescript-eslint/no-unused-vars
+   58:27   error    Unexpected any. Specify a different type                         @typescript-eslint/no-explicit-any
+  190:118  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+  190:127  error    `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`  react/no-unescaped-entities
+
+/Users/umamaheshwari/Downloads/GUI_Programs 2/TrustCheck/client/src/app/scam-database/page.tsx
+  13:5   warning  'Filter' is defined but never used         @typescript-eslint/no-unused-vars
+  14:5   warning  'MessageCircle' is defined but never used  @typescript-eslint/no-unused-vars
+  18:5   warning  'Shield' is defined but never used         @typescript-eslint/no-unused-vars
+  28:44  error    Unexpected any. Specify a different type   @typescript-eslint/no-explicit-any
+  45:18  warning  'error' is defined but never used          @typescript-eslint/no-unused-vars
+  64:18  warning  'error' is defined but never used          @typescript-eslint/no-unused-vars
+  81:18  warning  'error' is defined but never used          @typescript-eslint/no-unused-vars
+
+/Users/umamaheshwari/Downloads/GUI_Programs 2/TrustCheck/client/src/app/watchlist/page.tsx
+   4:18  warning  'AnimatePresence' is defined but never used  @typescript-eslint/no-unused-vars
+  10:5   warning  'ShieldAlert' is defined but never used      @typescript-eslint/no-unused-vars
+  13:5   warning  'TrendingDown' is defined but never used     @typescript-eslint/no-unused-vars
+  14:5   warning  'ArrowUpRight' is defined but never used     @typescript-eslint/no-unused-vars
+  16:5   warning  'Info' is defined but never used             @typescript-eslint/no-unused-vars
+  17:5   warning  'History' is defined but never used          @typescript-eslint/no-unused-vars
+  18:5   warning  'X' is defined but never used                @typescript-eslint/no-unused-vars
+  21:8   warning  'RiskBadge' is defined but never used        @typescript-eslint/no-unused-vars
+  27:48  error    Unexpected any. Specify a different type     @typescript-eslint/no-explicit-any
+  43:25  error    Unexpected any. Specify a different type     @typescript-eslint/no-explicit-any
+  69:18  warning  'error' is defined but never used            @typescript-eslint/no-unused-vars
+  83:18  warning  'error' is defined but never used            @typescript-eslint/no-unused-vars
+
+/Users/umamaheshwari/Downloads/GUI_Programs 2/TrustCheck/client/src/components/Sidebar.tsx
+  12:5   warning  'Settings' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 @typescript-eslint/no-unused-vars
+  87:13  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+/Users/umamaheshwari/Downloads/GUI_Programs 2/TrustCheck/client/src/components/Sidebar.tsx:87:13
+  85 |     useEffect(() => {
+  86 |         if (!preferences.saveHistory && scans.length > 0) {
+> 87 |             setScans([]);
+     |             ^^^^^^^^ Avoid calling setState() directly within an effect
+  88 |         }
+  89 |     }, [preferences.saveHistory, scans.length]);
+  90 |  react-hooks/set-state-in-effect
+
+✖ 53 problems (21 errors, 32 warnings)
+

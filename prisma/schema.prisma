@@ -1,0 +1,78 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../server/node_modules/.prisma/client"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model User {
+  id                    String   @id @default(uuid())
+  email                 String   @unique
+  password              String
+  role                  String   @default("USER")
+  plan                  String   @default("FREE") // FREE, PRO, BUSINESS
+  stripeCustomerId      String?
+  emailAlerts           Boolean  @default(false)
+  notificationsEnabled  Boolean  @default(true)
+  createdAt             DateTime @default(now())
+
+  scans         ScanResult[]
+  watchlist     WatchDomain[]
+  reports       ScamReport[]
+  subscriptions Subscription[]
+}
+
+model Subscription {
+  id        String   @id @default(uuid())
+  plan      String
+  status    String   // active, canceled, past_due
+  startDate DateTime @default(now())
+  endDate   DateTime?
+  stripeSubscriptionId String?
+
+  userId String
+  user   User @relation(fields: [userId], references: [id])
+}
+
+model ScanResult {
+  id        String   @id @default(uuid())
+  url       String
+  score     Int
+  riskLevel String
+  createdAt DateTime @default(now())
+
+  userId String?
+  user   User? @relation(fields: [userId], references: [id])
+}
+
+model ScamReport {
+  id          String   @id @default(uuid())
+  domain      String
+  description String
+  evidence    String?
+  votes       Int      @default(1)
+  createdAt   DateTime @default(now())
+
+  userId String
+  user   User @relation(fields: [userId], references: [id])
+}
+
+model WatchDomain {
+  id        String   @id @default(uuid())
+  domain    String
+  createdAt DateTime @default(now())
+
+  userId String
+  user   User @relation(fields: [userId], references: [id])
+}
+
+model Article {
+  id        String   @id @default(uuid())
+  title     String
+  content   String
+  category  String
+  createdAt DateTime @default(now())
+}
